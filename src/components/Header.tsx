@@ -7,8 +7,8 @@ import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
+  { href: "/", label: "KI-Automatisierung" },
   { href: "/webdesign", label: "Webdesign" },
-  { href: "/automatisierung", label: "KI-Automatisierung" },
   { href: "/leistungen", label: "Leistungen" },
   { href: "/cases", label: "Case Studies" },
   { href: "/wissen", label: "Wissen" },

@@ -39,7 +39,7 @@ const services = [
       "Für Unternehmen, die über eine Website hinaus Portale, Dashboards, Buchungssysteme oder interne Tools benötigen.",
     href: "/web-app-entwicklung",
     linkLabel: "Web-App ansehen",
-    secondaryHref: "/automatisierung",
+    secondaryHref: "/",
     secondaryLabel: "Automatisierung ansehen",
   },
   {

@@ -9,7 +9,7 @@ const serviceLinks = [
   ["/landingpage-erstellen-lassen", "Landingpage erstellen lassen"],
   ["/funnel-erstellen-lassen", "Funnel erstellen lassen"],
   ["/web-app-entwicklung", "Web App Entwicklung"],
-  ["/automatisierung", "KI-Automatisierung"],
+  ["/", "KI-Automatisierung"],
   ["/individuelle-ki-loesungen", "Individuelle KI-Lösungen"],
   ["/hosting-wartung", "Hosting & Wartung"],
 ] as const;
@@ -31,7 +31,7 @@ const locationLinks = [
 
 export default function Footer({ webdesignFocus = false }: { webdesignFocus?: boolean }) {
   const links = webdesignFocus ? serviceLinks : [
-    ["/automatisierung", "KI-Automatisierung"],
+    ["/", "KI-Automatisierung"],
     ["/ki-beratung", "KI-Strategie & Beratung"],
     ["/prozessautomatisierung", "Tools & Systeme vernetzen"],
     ["/crm-automatisierung", "CRM einrichten & automatisieren"],

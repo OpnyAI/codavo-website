@@ -9,7 +9,6 @@ import { SEO_CONFIG } from "@/lib/seo";
 
 const staticPaths = [
   "/",
-  "/automatisierung",
   "/prozessautomatisierung",
   "/crm-automatisierung",
   "/ki-beratung",
@@ -29,8 +28,7 @@ const staticPaths = [
 ] as const;
 
 const verifiedStaticUpdates: Partial<Record<(typeof staticPaths)[number], string>> = {
-  "/": "2026-11-09",
-  "/automatisierung": "2026-11-12",
+  "/": "2026-12-01",
   "/prozessautomatisierung": "2026-11-12",
   "/crm-automatisierung": "2026-11-12",
   "/ki-beratung": "2026-11-12",
@@ -39,7 +37,7 @@ const verifiedStaticUpdates: Partial<Record<(typeof staticPaths)[number], string
   "/faq": "2026-11-06",
   "/kontakt": "2026-11-06",
   "/leistungen": "2026-11-09",
-  "/webdesign": "2026-11-09",
+  "/webdesign": "2026-12-01",
   "/hosting-wartung": "2026-10-07",
   "/wissen": "2026-11-12",
 };

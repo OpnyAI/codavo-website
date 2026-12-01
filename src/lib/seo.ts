@@ -5,9 +5,9 @@ export const SEO_CONFIG = {
   companyName: "Codavo",
   description:
     "Codavo unterstützt den industriellen Mittelstand mit KI-Automatisierung, KI-Beratung, Systemintegration und individuellen KI-Lösungen. Ergänzend entwickelt Codavo Unternehmenswebsites, Landingpages und Funnel.",
-  defaultTitle: "Professionelle Unternehmenswebsites | Codavo Webstudio",
+  defaultTitle: "KI-Automatisierung für den industriellen Mittelstand | Codavo",
   defaultDescription:
-    "Individuelle Websites, Landingpages und Funnel für Unternehmen, die bei Google und in KI-Systemen organisch sichtbar werden und qualifizierte Anfragen gewinnen.",
+    "Codavo automatisiert manuelle Abläufe im industriellen Mittelstand. KI-Beratung, ERP- und CRM-Integration und individuelle KI-Lösungen. Ergänzend: Webdesign für Unternehmen.",
   ogImage: {
     path: "/og.jpg",
     width: 886,

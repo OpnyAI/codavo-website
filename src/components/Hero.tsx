@@ -87,19 +87,18 @@ export default function Hero() {
         <div className="grid grid-cols-[minmax(0,1fr)] items-center gap-10 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-16">
         <div className="min-w-0 text-center lg:text-left">
           <p className="eyebrow fade-up text-white/65">
-            Webdesign aus Stuttgart · Individuell entwickelt
+            Webdesign für Unternehmen · Individuell entwickelt
           </p>
 
           <h1 className="display-title fade-up delay-1 mx-auto mt-5 max-w-4xl text-white lg:mx-0">
-            Professionelle Websites, die Vertrauen schaffen und neue Kunden
-            gewinnen.
+            Individuelles Webdesign für professionelle Unternehmenswebsites.
           </h1>
 
           <p className="lede fade-up delay-2 mx-auto mt-6 max-w-2xl lg:mx-0 lg:max-w-xl">
-            Codavo entwickelt individuelle Websites für Unternehmen aus
-            Stuttgart und der Umgebung – mit klarer Positionierung,
-            professioneller Gestaltung und einer Nutzerführung, die aus
-            Besuchern qualifizierte Anfragen macht.
+            Codavo entwickelt aus Berglen bei Stuttgart individuelle Websites
+            für Unternehmen im deutschsprachigen Raum – mit klarer Positionierung,
+            professioneller Gestaltung und einer Nutzerführung, die
+            qualifizierte Anfragen unterstützt.
           </p>
 
           <p className="mt-6 inline-flex rounded-full border border-white/10 bg-white/[0.035] px-4 py-2 text-xs font-medium text-slate-200 shadow-[inset_0_1px_0_rgba(255,255,255,0.04)]">

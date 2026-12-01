@@ -10,7 +10,7 @@ export default function HeroChips() {
     },
     {
       label: "Digitale Systemarchitektur",
-      href: "/automatisierung",
+      href: "/",
       ariaLabel: "Zu digitaler Systemarchitektur",
     },
   ];

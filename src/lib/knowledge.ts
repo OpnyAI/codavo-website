@@ -371,7 +371,7 @@ export const knowledgeArticles = {
           "Wenn mehrere Schritte, Tracking und Folgeprozesse zusammenkommen.",
       },
       {
-        href: "/automatisierung",
+        href: "/",
         label: "KI-Automatisierung",
         description:
           "Wenn Website, Funnel, Software und Prozesse gemeinsam geplant werden müssen.",
@@ -560,7 +560,7 @@ export const knowledgeArticles = {
           "Grundlagen moderner Sichtbarkeit im Überblick.",
       },
       {
-        href: "/automatisierung",
+        href: "/",
         label: "KI-Automatisierung",
         description:
           "Wenn Website, Funnel, Software und Datenlogik zusammengedacht werden.",
@@ -867,7 +867,7 @@ export const knowledgeArticles = {
           "Der fokussierte Einstieg für Angebote und Kampagnen.",
       },
       {
-        href: "/automatisierung",
+        href: "/",
         label: "KI-Automatisierung",
         description:
           "Wenn Funnel, CRM, Tracking und interne Prozesse verbunden werden sollen.",
@@ -962,7 +962,7 @@ export const knowledgeArticles = {
           "Für Portale, Dashboards und browserbasierte Anwendungen.",
       },
       {
-        href: "/automatisierung",
+        href: "/",
         label: "KI-Automatisierung",
         description:
           "Wenn Software mit Website, Funnel, Tracking und Prozessen zusammenspielt.",
@@ -1044,7 +1044,7 @@ export const knowledgeArticles = {
       "Ein digitales Unternehmenssystem verbindet Website, Landingpages, Funnel, Leadprozess, Software, Tracking, Automatisierung und KI-Unterstützung zu einer durchgängigen Architektur. Ziel ist, dass Anfragen, Daten und Aufgaben nicht in einzelnen Tools verloren gehen.",
     cluster: "digitalisierung-mittelstand",
     primaryMoneyPage: {
-      href: "/automatisierung",
+      href: "/",
       label: "KI-Automatisierung",
       description:
         "Architektur für Website, Funnel, Software, Tracking, Automatisierung und KI.",
