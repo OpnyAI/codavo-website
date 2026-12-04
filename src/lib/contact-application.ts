@@ -4,6 +4,7 @@ export const projectTypeOptions = [
   "Landingpage oder Funnel",
   "Web-App oder individuelle Software",
   "SEO, AEO und KI-Auffindbarkeit",
+  "KI-Automatisierung",
   "Noch unsicher – ich wünsche eine Einordnung",
 ] as const;
 
